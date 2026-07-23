@@ -13,6 +13,7 @@ function numeroAleatorio()
 
 function generarAleatorios() 
 {
+    aleatorios=[];
     /*Recuperar valor ingresado por usuario*/
     let numeroCiclo=recuperarInt("CmpAleatorio");
     /*Inicializar for para generar numeros aleatorios*/
