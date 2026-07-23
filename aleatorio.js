@@ -16,14 +16,18 @@ function generarAleatorios()
     /*Recuperar valor ingresado por usuario*/
     let numeroCiclo=recuperarInt("CmpAleatorio");
     /*Inicializar for para generar numeros aleatorios*/
-    for (let index = 0; index < numeroCiclo; index++) 
+    if (numeroCiclo>=5&&numeroCiclo<=20) 
         {
-        let numeroRandom=numeroAleatorio();
-        aleatorios.push(numeroRandom);
-        }
-    /*Mostrar el arreglo*/
-    console.log(aleatorios);
-    mostrarResultados(aleatorios);
+        for (let index = 0; index < numeroCiclo; index++) 
+            {
+            let numeroRandom=numeroAleatorio();
+            aleatorios.push(numeroRandom);
+            }
+            /*Mostrar el arreglo*/
+            console.log(aleatorios);
+            mostrarResultados(aleatorios);
+        } 
+    else {alert("¡El numero ingresado no es VALIDO!");return;}
 }
 
 function mostrarResultados(arregloNumeros) 
