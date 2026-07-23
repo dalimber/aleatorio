@@ -21,6 +21,13 @@ function recuperaraTexto(idComponente){
         componente=document.getElementById(idComponente);
         componente.innerText=mensaje;
     }
+
+    function mostrarHtml(idComponente,mensaje){
+        let componente;
+        componente=document.getElementById(idComponente);
+        componente.innerHTML=mensaje;
+    }
+
     function mostrarTextoEnCaja(idComponente,mensaje){
         let componente;
         componente=document.getElementById(idComponente);

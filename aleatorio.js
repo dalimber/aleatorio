@@ -1,3 +1,6 @@
+/*Declarar e inicializar arreglo*/
+let aleatorios=[];
+
 function numeroAleatorio() 
 {
     const inicio=1;
@@ -10,8 +13,6 @@ function numeroAleatorio()
 
 function generarAleatorios() 
 {
-    /*Declarar e inicializar arreglo*/
-    let aleatorios=[];
     /*Recuperar valor ingresado por usuario*/
     let numeroCiclo=recuperarInt("CmpAleatorio");
     /*Inicializar for para generar numeros aleatorios*/
@@ -22,5 +23,24 @@ function generarAleatorios()
         }
     /*Mostrar el arreglo*/
     console.log(aleatorios);
-    
+    mostrarResultados(aleatorios);
+}
+
+function mostrarResultados(arregloNumeros) 
+{
+    /*Recuperar DIV  donde se ubica la tabla*/
+    //let cmpTabla=document.getElementById("tablaDinamica");
+    /*Declarar e inicializar variable que contiene esquema de tabla*/
+    let contenidoTabla="<table><tr><th>NUMEROS</tr></th>";
+    /*Variable para guardar valor de arreglo*/
+    let numero;
+    /*Inicializamos for para mostrar datos del arreglo*/
+    for (let index = 0; index < arregloNumeros.length; index++) 
+        {
+            contenidoTabla+="<tr><td>";
+            contenidoTabla+=aleatorios[index];
+            contenidoTabla+="</td></tr>";
+        }
+        contenidoTabla+="</table>";
+        return mostrarHtml("tablaDinamica",contenidoTabla);
 }
